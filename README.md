@@ -335,13 +335,14 @@ npm start
 
 # 👨‍💻 Team
 
+### A Sharanika
+
+• Python Developer
+
+
 ### Maharishee Ambati
 
 • Full Stack Developer • Devops Engineer
-
-### Alluri Ram Roshith
-
-• Python Developer
 
 ---
 
@@ -367,7 +368,7 @@ Licensed under the **MIT License**.
 
 🏆 Winner - GDG WOW Vizag 2026 Hackathon
 
-Built with ❤️ by <b>Maharishee ambati</b>
+Built with ❤️ by <b>A Sharanika</b>
 
 ⭐ If you found this project interesting, please consider starring the repository.
 
