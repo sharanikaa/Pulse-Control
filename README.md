@@ -1,6 +1,5 @@
 <p align="center">
 
-<img src="https://img.shields.io/badge/🏆_WOW_Vizag_2026-Hackathon_Winner-FFD700?style=for-the-badge&labelColor=000000">
 <img src="https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=nextdotjs">
 <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=white">
 <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
@@ -19,8 +18,7 @@ Enterprise AI Incident Intelligence Platform
 
 <p align="center">
 
-🏆 <b>Winner - GDG WOW Vizag 2026 Hackathon</b>
-
+🏆 Pulse Control
 Transforming noisy infrastructure alerts into explainable, evidence-backed incidents using deterministic root cause analysis, AI validation, operational knowledge, and recovery intelligence.
 
 </p>
@@ -35,10 +33,7 @@ Transforming noisy infrastructure alerts into explainable, evidence-backed incid
 
 ---
 
-# 🏆 Hackathon Winner
-
-PulseControl was recognized as a **Winner** at the **WOW Vizag 2026 Hackathon**.
-
+# 🏆 Pulse Control
 The project tackles one of the biggest challenges in modern Site Reliability Engineering (SRE): **Alert Fatigue**.
 
 Instead of overwhelming engineers with hundreds of infrastructure alerts, PulseControl intelligently correlates telemetry into a single explainable incident with evidence-backed reasoning, AI-assisted validation, business impact analysis, and recovery intelligence.
@@ -301,14 +296,6 @@ Continuous Learning
 
 # 🚀 Getting Started
 
-## Clone Repository
-
-```bash
-git clone https://github.com/rishee01/gdg_wow_vizag_2026.git
-
-cd gdg_wow_vizag_2026
-```
-
 ## Install Dependencies
 
 ```bash
@@ -333,28 +320,10 @@ npm start
 
 ---
 
-# 👨‍💻 Team
-
-### A Sharanika
-
-• Python Developer
-
-
-### Maharishee Ambati
-
-• Full Stack Developer • Devops Engineer
-
----
-
-# 🏅 Achievement
-
-🏆 **Winner - WOW Vizag 2026 Hackathon**
-
 **Category**
 
 • Cloud • DevOps
 
-PulseControl was built during the WOW Vizag 2026 Hackathon and recognized as one of the winning projects for its innovative approach to explainable AI, deterministic incident correlation, and intelligent operational workflows.
 
 ---
 
@@ -365,8 +334,6 @@ Licensed under the **MIT License**.
 ---
 
 <p align="center">
-
-🏆 Winner - GDG WOW Vizag 2026 Hackathon
 
 Built with ❤️ by <b>A Sharanika</b>
 
