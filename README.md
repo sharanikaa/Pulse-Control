@@ -18,8 +18,7 @@ Enterprise AI Incident Intelligence Platform
 
 <p align="center">
 
-🏆 Pulse Control
-Transforming noisy infrastructure alerts into explainable, evidence-backed incidents using deterministic root cause analysis, AI validation, operational knowledge, and recovery intelligence.
+🏆Transforming noisy infrastructure alerts into explainable, evidence-backed incidents using deterministic root cause analysis, AI validation, operational knowledge, and recovery intelligence.
 
 </p>
 
